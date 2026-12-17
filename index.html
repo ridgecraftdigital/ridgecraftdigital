@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ridgecraft Digital</title>
+<meta name="description" content="Websites, Google Business Profiles and hosting for small businesses in East Tennessee. Free sample first. Run by Lofton Ford and Skylar Hall.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..900&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --night:#0d1a1f;--night2:#132630;--ridge1:#1d3a44;--ridge2:#2b5560;--ridge3:#3f7479;
+  --bg:#f6f4ef;--card:#fff;--fg:#14211f;--muted:#51605d;--rule:#dfdbd0;--rule2:#b9b4a6;
+  --accent:#e8a33d;--accentDeep:#b9741a;--onAccent:#1b1205;--onNight:#eaf1ef;--mutedNight:#9fb4b2;
+  --display:"Archivo",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-stretch:112%;line-height:1.05;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);font-weight:800}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--night)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(13,26,31,.92);backdrop-filter:saturate(1.2);color:var(--onNight);border-bottom:1px solid rgba(255,255,255,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px var(--display);font-stretch:115%}
+nav.links{display:flex;gap:24px;font-size:15px}nav.links a{text-decoration:none;color:var(--mutedNight)}nav.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:8px;border:2px solid var(--accent);background:var(--accent);color:var(--onAccent);font:600 16px var(--body);text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px -10px var(--accent)}.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.28);color:var(--onNight)}
+.btn.line{background:transparent;border-color:var(--rule2);color:var(--fg)}
+/* hero */
+.hero{background:var(--night);color:var(--onNight);padding-block:64px 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(42px,5.8vw,74px);font-weight:900}
+.hero .lead{font-size:19px;color:var(--mutedNight);margin-top:20px;max-width:36ch}
+.facts{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px;font-size:15.5px}
+.facts li{display:flex;gap:10px;align-items:flex-start}.facts svg{flex:none;color:var(--accent);margin-top:3px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stage{position:relative;aspect-ratio:600/460;width:100%}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* hero build animation */
+@keyframes rise{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drawR{to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@keyframes glow{0%,100%{opacity:.0}50%{opacity:.9}}
+.r1,.r2,.r3{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}.r2{animation-delay:.15s}.r3{animation-delay:.3s}
+.rline{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-dasharray:1400;stroke-dashoffset:1400;animation:drawR 2.2s ease .4s forwards}
+.win{animation:rise .8s cubic-bezier(.2,.7,.2,1) 1.1s both}
+.b{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.4,.5,1) both}
+.phone{animation:rise .9s cubic-bezier(.2,.7,.2,1) 3.2s both}
+.ping{animation:glow 1.8s ease 4.2s 2 both}
+@media (prefers-reduced-motion:reduce){.r1,.r2,.r3,.win,.b,.phone{animation:none}.rline{animation:none;stroke-dashoffset:0}.ping{animation:none;opacity:0}}
+/* sections */
+section{padding-block:88px}
+.sub{color:var(--muted);font-size:18px;max-width:60ch;margin-top:14px}
+.dark{background:var(--night);color:var(--onNight)}.dark .sub{color:var(--mutedNight)}
+/* builder */
+.builder{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:36px;margin-top:40px;align-items:center}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:26px}
+.dark .panel{background:var(--night2);border-color:rgba(255,255,255,.1)}
+label.f{display:block;font:600 14px var(--body);margin:0 0 6px}
+input,select,textarea{width:100%;min-height:48px;border:1.5px solid var(--rule2);border-radius:8px;background:#fff;color:var(--fg);font:16px var(--body);padding:10px 14px}
+.dark input,.dark select{background:#0b161a;color:var(--onNight);border-color:rgba(255,255,255,.2)}
+textarea{min-height:110px;resize:vertical}
+.fld{margin-bottom:18px}.fld:last-child{margin-bottom:0}
+.sw{display:flex;gap:10px;flex-wrap:wrap}
+.sw button{width:44px;height:44px;border-radius:50%;border:3px solid transparent;cursor:pointer;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.sw button[aria-pressed=true]{border-color:#fff}
+.device{width:min(100%,330px);margin:0 auto;border-radius:34px;background:#05090b;padding:12px;box-shadow:0 40px 80px -40px #000}
+.screen{border-radius:24px;overflow:hidden;background:#fff;color:#1b1b1b;font:14px/1.45 var(--body);height:560px;display:flex;flex-direction:column}
+.s-top{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid #eee;font-weight:700}
+.s-mark{width:26px;height:26px;border-radius:6px;display:grid;place-items:center;color:#fff;font-size:11px}
+.s-hero{padding:22px 16px 18px;color:#fff;transition:background .4s ease}
+.s-hero h4{font:800 25px/1.08 var(--display);font-stretch:108%;margin:0}
+.s-hero p{opacity:.9;margin-top:8px;font-size:13.5px}
+.s-btn{display:inline-block;margin-top:14px;background:#fff;padding:9px 14px;border-radius:7px;font-weight:700;font-size:13px}
+.s-list{padding:14px 16px;display:grid;gap:8px;flex:1}
+.s-item{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid #eee;border-radius:9px;font-weight:600;font-size:13.5px;animation:fade .3s ease}
+.s-dot{width:10px;height:10px;border-radius:50%}
+.s-call{margin:0 14px 14px;padding:12px;border-radius:9px;color:#fff;text-align:center;font-weight:700}
+/* work */
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.wcard{display:flex;flex-direction:column;min-width:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:var(--card);text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+.wcard:hover{transform:translateY(-2px);border-color:var(--rule2)}
+.wprev{aspect-ratio:16/8;display:flex;align-items:flex-end;padding:20px;color:#fff;position:relative;overflow:hidden}
+.wprev b{font:900 26px/1 var(--display);font-stretch:110%;position:relative}
+.wprev i{position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;border-radius:50%;opacity:.25;background:#fff;transition:transform .5s ease}
+.wcard:hover .wprev i{transform:scale(1.05)}
+.wbody{padding:18px 20px 20px}.wbody p{color:var(--muted);font-size:15px;margin-top:4px}
+.wbody .go{display:inline-block;margin-top:12px;font-weight:600;color:var(--accentDeep)}
+.tagline{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+/* plans */
+.setup{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:40px;padding:28px;border-radius:14px;background:var(--night);color:var(--onNight)}
+.price{font:900 46px/1 var(--display);font-stretch:110%}.price small{font:500 16px var(--body);color:var(--mutedNight)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.plan{border:1px solid var(--rule);border-radius:14px;background:var(--card);padding:26px;display:flex;flex-direction:column;gap:14px}
+.plan.hl{border:2px solid var(--accent)}
+.plan h3{font-size:24px;font-weight:800}
+.plan .price{font-size:40px;color:var(--fg)}.plan .price small{color:var(--muted)}
+.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:15px}
+.plan li{display:flex;gap:9px;align-items:flex-start}.plan li svg{flex:none;color:var(--accentDeep);margin-top:3px}
+.hours{font-weight:600}
+.note{margin-top:18px;color:var(--muted);font-size:14.5px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px;position:relative}
+.steps h3{font-size:21px;font-weight:800;margin:16px 0 8px}
+.steps p{color:var(--mutedNight);font-size:15.5px}
+.steps .bar{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--accent),rgba(232,163,61,.15))}
+/* faq */
+.faq{max-width:840px;margin-top:28px}
+details{border-bottom:1px solid var(--rule);padding:18px 0}
+summary{cursor:pointer;font:600 18px var(--body);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accentDeep);font-size:24px;line-height:1}details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;max-width:70ch}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;margin-top:40px}
+.cline{display:flex;flex-wrap:wrap;overflow-wrap:anywhere;gap:12px;align-items:center;font-size:17px;margin-top:14px}.cline svg{color:var(--accent)}
+.copybtn{border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--onNight);border-radius:6px;padding:0 10px;min-height:36px;cursor:pointer;font:500 13px var(--body)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.msg{margin-top:12px;color:var(--mutedNight);font-size:14.5px}
+.preview{white-space:pre-wrap;background:#0b161a;border:1px dashed rgba(255,255,255,.25);border-radius:8px;padding:14px;font-size:14px;margin-top:12px;display:none}
+.preview.show{display:block}
+footer{background:#081115;color:var(--mutedNight);padding-block:36px 110px;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.callbar{display:none}
+@media (max-width:900px){
+  nav.links,header .btn{display:none}
+  .hero .wrap,.builder,.contact{grid-template-columns:minmax(0,1fr)}
+  .hero{padding-top:36px}
+  .work,.plans{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .setup{grid-template-columns:minmax(0,1fr)}
+  section{padding-block:64px}
+  .cta .btn{flex:1 1 100%}
+  .row2{grid-template-columns:minmax(0,1fr)}
+  .callbar{display:flex;position:fixed;inset:auto 0 0;z-index:30;gap:10px;background:var(--night);border-top:1px solid rgba(255,255,255,.1);padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+  .callbar .btn{flex:1}
+}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.screen{height:520px}}
+</style>
+
+<meta property="og:title" content="Ridgecraft Digital"><meta property="og:description" content="Websites for East Tennessee businesses. Free sample first.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 30 30%22%3E%3Crect width=%2230%22 height=%2230%22 rx=%227%22 fill=%22%23e8a33d%22/%3E%3Cpath d=%22M4 22 L11 12 L15 17 L19 10 L26 22Z%22 fill=%22%230d1a1f%22/%3E%3C/svg%3E">
+</head><body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#e8a33d"/><path d="M4 22 L11 12 L15 17 L19 10 L26 22Z" fill="#0d1a1f"/></svg>Ridgecraft Digital</a>
+  <nav class="links" aria-label="Sections"><a href="#try">Try it</a><a href="#work">Samples</a><a href="#plans">Prices</a><a href="#how">How it works</a><a href="#questions">Questions</a></nav>
+  <a class="btn" href="#contact">Get a free sample</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+  <div style="padding-bottom:64px">
+    <h1>Websites for East Tennessee businesses</h1>
+    <p class="lead">We build simple, fast websites for local service businesses, fix up your Google Business Profile, and keep it all running.</p>
+    <ul class="facts">
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>A free sample of your site before you pay anything</li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>$500 setup, split into two payments of $250</li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Run by Lofton Ford and Skylar Hall, out of Newport</li>
+    </ul>
+    <div class="cta"><a class="btn" href="#contact">Get a free sample</a><a class="btn ghost" href="#try">See it with your business</a></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMax meet">
+      <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1a1f"/><stop offset="1" stop-color="#16303a"/></linearGradient></defs>
+      <rect width="600" height="460" fill="url(#sky)"/>
+      <circle cx="470" cy="90" r="46" fill="#e8a33d" opacity=".16"/><circle cx="470" cy="90" r="24" fill="#e8a33d" opacity=".5"/>
+      <path class="r1" d="M0 300 L90 220 L160 260 L250 170 L330 240 L410 190 L520 250 L600 210 V460 H0Z" fill="var(--ridge1)"/>
+      <path class="rline" d="M0 300 L90 220 L160 260 L250 170 L330 240 L410 190 L520 250 L600 210"/>
+      <path class="r2" d="M0 350 L120 290 L210 330 L300 270 L400 330 L480 300 L600 340 V460 H0Z" fill="var(--ridge2)"/>
+      <path class="r3" d="M0 400 L140 360 L260 395 L380 355 L500 390 L600 370 V460 H0Z" fill="var(--ridge3)"/>
+      <g transform="translate(70 70)"><g class="win">
+        <rect width="380" height="270" rx="12" fill="#f6f4ef"/>
+        <rect width="380" height="30" rx="12" fill="#e3ded2"/><rect y="18" width="380" height="12" fill="#e3ded2"/>
+        <circle cx="16" cy="15" r="5" fill="#d26a5a"/><circle cx="32" cy="15" r="5" fill="#e8a33d"/><circle cx="48" cy="15" r="5" fill="#6fa86a"/>
+        <rect x="80" y="9" width="220" height="12" rx="6" fill="#f6f4ef"/>
+        <g class="b" style="animation-delay:1.6s"><rect x="16" y="44" width="348" height="92" rx="8" fill="#2f6b34"/><rect x="30" y="64" width="160" height="16" rx="3" fill="#fff"/><rect x="30" y="86" width="110" height="10" rx="3" fill="#fff" opacity=".7"/><rect x="30" y="106" width="70" height="20" rx="5" fill="#e8a33d"/></g>
+        <g class="b" style="animation-delay:2.0s"><rect x="16" y="148" width="108" height="70" rx="8" fill="#fff" stroke="#e3ded2"/><circle cx="36" cy="168" r="8" fill="#2f6b34" opacity=".8"/><rect x="28" y="186" width="70" height="8" rx="3" fill="#cfc9bb"/><rect x="28" y="200" width="50" height="8" rx="3" fill="#e3ded2"/></g>
+        <g class="b" style="animation-delay:2.25s"><rect x="136" y="148" width="108" height="70" rx="8" fill="#fff" stroke="#e3ded2"/><circle cx="156" cy="168" r="8" fill="#2f6b34" opacity=".8"/><rect x="148" y="186" width="70" height="8" rx="3" fill="#cfc9bb"/><rect x="148" y="200" width="50" height="8" rx="3" fill="#e3ded2"/></g>
+        <g class="b" style="animation-delay:2.5s"><rect x="256" y="148" width="108" height="70" rx="8" fill="#fff" stroke="#e3ded2"/><circle cx="276" cy="168" r="8" fill="#2f6b34" opacity=".8"/><rect x="268" y="186" width="70" height="8" rx="3" fill="#cfc9bb"/><rect x="268" y="200" width="50" height="8" rx="3" fill="#e3ded2"/></g>
+        <g class="b" style="animation-delay:2.8s"><rect x="16" y="230" width="348" height="26" rx="6" fill="#14211f"/><rect x="140" y="239" width="100" height="8" rx="3" fill="#e8a33d"/></g>
+      </g></g>
+      <g transform="translate(400 150)"><g class="phone">
+        <rect width="140" height="260" rx="22" fill="#05090b"/>
+        <rect x="8" y="10" width="124" height="240" rx="16" fill="#f6f4ef"/>
+        <rect x="8" y="10" width="124" height="96" rx="16" fill="#2f6b34"/><rect x="8" y="90" width="124" height="16" fill="#2f6b34"/>
+        <rect x="20" y="36" width="80" height="12" rx="3" fill="#fff"/><rect x="20" y="54" width="60" height="8" rx="3" fill="#fff" opacity=".7"/><rect x="20" y="74" width="50" height="16" rx="4" fill="#e8a33d"/>
+        <rect x="18" y="118" width="104" height="26" rx="6" fill="#fff" stroke="#e3ded2"/><rect x="18" y="150" width="104" height="26" rx="6" fill="#fff" stroke="#e3ded2"/><rect x="18" y="182" width="104" height="26" rx="6" fill="#fff" stroke="#e3ded2"/>
+        <rect x="18" y="218" width="104" height="22" rx="6" fill="#2f6b34"/>
+        <circle class="ping" cx="70" cy="229" r="22" fill="none" stroke="#e8a33d" stroke-width="3"/>
+      </g></g>
+    </svg>
+  </div>
+</div></section>
+
+<section id="try"><div class="wrap">
+  <h2>See it with your business</h2>
+  <p class="sub">Type your business name and town, pick what you do, and watch the phone version of your site take shape. This is the same layout we start every sample from.</p>
+  <div class="builder">
+    <div class="panel">
+      <div class="fld"><label class="f" for="bn">Business name</label><input id="bn" value="Smoky Ridge Cleaning" maxlength="40"></div>
+      <div class="row2">
+        <div class="fld"><label class="f" for="bt">Town</label><input id="bt" value="Sevierville" maxlength="28"></div>
+        <div class="fld"><label class="f" for="bk">What you do</label><select id="bk">
+          <option value="clean">House and cabin cleaning</option><option value="lawn">Lawn care</option><option value="tree">Tree service</option><option value="handy">Handyman</option><option value="wash">Pressure washing</option><option value="paint">Painting</option></select></div>
+      </div>
+      <div class="fld"><span class="f" style="font:600 14px var(--body);display:block;margin-bottom:8px">Main color</span><div class="sw" id="sw" role="group" aria-label="Main color"></div></div>
+      <p style="color:var(--muted);font-size:14px;margin-top:6px">Made-up example names only. Your real sample uses your services, photos and phone number.</p>
+    </div>
+    <div class="device"><div class="screen" id="screen">
+      <div class="s-top"><span class="s-mark" id="smark">SR</span><span id="sname">Smoky Ridge Cleaning</span></div>
+      <div class="s-hero" id="shero"><h4 id="sh">House cleaning in Sevierville</h4><p id="sp">Homes and cabins, cleaned top to bottom.</p><span class="s-btn" id="sbtn">Get a free quote</span></div>
+      <div class="s-list" id="slist"></div>
+      <div class="s-call" id="scall">Call now</div>
+    </div></div>
+  </div>
+</div></section>
+
+<section id="work" style="background:#ece8de"><div class="wrap">
+  <h2>Samples we've built</h2>
+  <p class="sub">Each of these was made for a real local business before they paid anything. Tap one to look around.</p>
+  <div class="work">
+        <a class="wcard" href="#" data-sample="doubles" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#2f6b34,#7aa257)"><i></i><b>Double S Mowing</b></div><div class="wbody"><span class="tagline">Lawn care, Greeneville · sample</span><p>A mower lays fresh stripes across the lawn, and a yard planner turns into a ready-to-send text.</p><span class="go">Open sample</span></div></a>
+    <a class="wcard" href="#" data-sample="martinez" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#14213d,#1d3461)"><i style="background:#e2711d"></i><b>Martinez Handyman</b></div><div class="wbody"><span class="tagline">Handyman, Morristown · sample</span><p>A blueprint house draws itself, then marks the jobs. Customers build their whole job list room by room.</p><span class="go">Open sample</span></div></a>
+    <a class="wcard" href="#" data-sample="davestlc" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#5a3d28,#8a4b2a)"><i style="background:#7aa257"></i><b>Dave's TLC</b></div><div class="wbody"><span class="tagline">Landscaping, Morristown · sample</span><p>A yard that changes with the seasons you tap, showing what gets done in spring, summer, fall and winter.</p><span class="go">Open sample</span></div></a>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <h2>Prices</h2>
+  <p class="sub">One setup price for the site. Monthly care is optional, and you can pick any plan or none.</p>
+  <div class="setup">
+    <div><h3 style="font-size:26px;font-weight:800">Website setup</h3><p style="color:var(--mutedNight);margin-top:8px;max-width:60ch">A one-page site with your services, service area, photos and a quote form, plus a cleanup of your Google Business Profile. Tested on phones before launch. Two rounds of changes included.</p></div>
+    <div><div class="price">$500</div><p style="color:var(--mutedNight);margin-top:6px">$250 to start, $250 at launch</p></div>
+  </div>
+  <div class="plans">
+    <div class="plan"><h3>Basic</h3><div class="price">$50<small> /month</small></div><p class="hours">Up to 1 hour of work a month</p>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Hosting, security updates and daily backups</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Uptime check, fixed if the site goes down</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>One small change a month</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Replies within 2 business days</li></ul></div>
+    <div class="plan hl"><h3>Plus</h3><div class="price">$125<small> /month</small></div><p class="hours">Up to 2 hours of work a month</p>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Everything in Basic</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Up to four small changes a month</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Google profile kept current, two posts a month and review replies</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Monthly report of visits and calls</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Replies within 1 business day</li></ul></div>
+    <div class="plan"><h3>Full Service</h3><div class="price">$350<small> /month</small></div><p class="hours">Up to 4 hours of work a month</p>
+      <ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Everything in Plus</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Weekly Google posts and a review-request plan</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Up to eight social posts a month and seasonal promo pages</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Store and product updates for online shops</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Monthly call and same-day replies</li></ul></div>
+  </div>
+  <p class="note">Plans are month to month and cancel with 30 days' notice. Work past a plan's hours is quoted first and billed at $75 an hour. Your domain (about $15 a year) stays in your name.</p>
+</div></section>
+
+<section id="how" class="dark"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">No contracts to sign before you've seen anything.</p>
+  <div class="steps">
+    <div><div class="bar"></div><h3>See your sample</h3><p>We build a free sample of your site from what's already public about your business.</p></div>
+    <div><div class="bar"></div><h3>Make it yours</h3><p>Send your logo, photos and changes. The first $250 starts the build.</p></div>
+    <div><div class="bar"></div><h3>Go live</h3><p>Approve the final draft, we put it on your domain, and the second $250 is due.</p></div>
+    <div><div class="bar"></div><h3>Stay current</h3><p>Pick a monthly plan if you want us to keep it running, or take the files and host it yourself.</p></div>
+  </div>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Do I own the website?</summary><p>Yes. Your domain and Google Business Profile are in your name. Once the setup is paid, the site is yours to use. If you ever leave, we hand over the files.</p></details>
+    <details><summary>How long does it take?</summary><p>We aim to have a first draft ready within 10 business days of getting your logo, photos and details.</p></details>
+    <details><summary>Is the sample really free?</summary><p>Yes. You only pay if you decide to go ahead.</p></details>
+    <details><summary>I don't have good photos. Is that a problem?</summary><p>No. We can start with what you have and swap in better ones later. We never pass off stock photos as your work.</p></details>
+    <details><summary>Do I need a monthly plan?</summary><p>No. Plans are optional. Without one, we give you the site files so you can host them yourself.</p></details>
+    <details><summary>Can you promise more customers?</summary><p>No one honestly can. A clear site and a complete Google profile make it easier for people to find you and call. We don't write fake reviews.</p></details>
+  </div>
+</div></section>
+
+<section id="contact" class="dark"><div class="wrap">
+  <h2>Get a free sample</h2>
+  <div class="contact">
+    <div>
+      <p class="sub" style="margin-top:0">Call, text or email. Tell us your business name and town, and we'll send back a sample.</p>
+      <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:4234717871">(423) 471-7871</a></div>
+      <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span id="em">ridgecraftdigital@gmail.com</span><button class="copybtn" type="button" id="copyEm">Copy</button></div>
+      <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>PO Box 399, Newport, TN 37821</div>
+    </div>
+    <form class="panel" id="cf" novalidate>
+      <div class="row2"><div class="fld"><label class="f" for="cn">Your name</label><input id="cn" required autocomplete="name"></div><div class="fld"><label class="f" for="cb">Business name</label><input id="cb" required></div></div>
+      <div class="row2"><div class="fld"><label class="f" for="cp">Phone</label><input id="cp" type="tel" autocomplete="tel"></div><div class="fld"><label class="f" for="ct">Town</label><input id="ct"></div></div>
+      <div class="fld"><label class="f" for="cw">What do you do, and do you have a website now?</label><textarea id="cw"></textarea></div>
+      <button class="btn" type="submit" style="width:100%">Write my request</button>
+      <p class="msg" id="cmsg" role="status"></p>
+      <div class="preview" id="cprev"></div>
+      <button class="btn ghost" type="button" id="ccopy" style="width:100%;margin-top:10px;display:none">Copy request</button>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div><strong style="color:#fff">Ridgecraft Digital</strong><br>Lofton Ford and Skylar Hall · Newport, Tennessee</div><div>(423) 471-7871 · ridgecraftdigital@gmail.com</div></div></footer>
+<div class="callbar"><a class="btn" href="tel:4234717871">Call or text</a><a class="btn ghost" href="#contact">Free sample</a></div>
+
+<script>
+(function(){
+var SAMPLES={doubles:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#double-s-mowing',martinez:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#martinez-handyman',davestlc:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#daves-tlc'};
+document.querySelectorAll('[data-sample]').forEach(function(a){var u=SAMPLES[a.dataset.sample];if(u)a.href=u;else{a.removeAttribute('target');a.href='#contact';}});
+var K={
+ clean:{h:'House cleaning in',p:'Homes and cabins, cleaned top to bottom.',s:['Standard cleaning','Deep cleaning','Cabin turnovers','Move-in and move-out']},
+ lawn:{h:'Lawn care in',p:'Mowing, edging and cleanups on your schedule.',s:['Weekly mowing','Edging and trimming','Leaf cleanup','Mulch and beds']},
+ tree:{h:'Tree service in',p:'Removal, trimming and storm cleanup.',s:['Tree removal','Trimming','Storm cleanup','Stump grinding']},
+ handy:{h:'Home repairs in',p:'The small jobs on your list, done right.',s:['Drywall and paint','Doors and locks','Fixtures','Mounting']},
+ wash:{h:'Pressure washing in',p:'Houses, driveways and decks, back to clean.',s:['House washing','Driveways','Decks and fences','Roof washing']},
+ paint:{h:'Painting in',p:'Interior and exterior, with clean lines.',s:['Interior painting','Exterior painting','Cabinets','Deck staining']}
+};
+var COLORS=['#2f6b34','#1d3461','#8a4b2a','#0f766e','#b42318','#14211f'];var col=COLORS[0];
+var sw=document.getElementById('sw');
+COLORS.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.style.background=c;b.setAttribute('aria-label','Color '+(i+1));b.setAttribute('aria-pressed',i===0?'true':'false');
+  b.addEventListener('click',function(){col=c;sw.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');draw(false);});sw.appendChild(b);});
+var last='';
+function initials(n){var w=n.trim().split(/\s+/).filter(Boolean);return ((w[0]||'')[0]||'')+((w[1]||'')[0]||'');}
+function draw(rebuild){
+  var n=document.getElementById('bn').value.trim()||'Your Business',t=document.getElementById('bt').value.trim()||'Your Town',k=K[document.getElementById('bk').value];
+  document.getElementById('sname').textContent=n;
+  var m=document.getElementById('smark');m.textContent=initials(n).toUpperCase();m.style.background=col;
+  document.getElementById('shero').style.background=col;
+  document.getElementById('sh').textContent=k.h+' '+t;
+  document.getElementById('sp').textContent=k.p;
+  document.getElementById('sbtn').style.color=col;
+  document.getElementById('scall').style.background=col;
+  var key=document.getElementById('bk').value+col;
+  if(rebuild!==false||key!==last){last=key;var l=document.getElementById('slist');l.textContent='';
+    k.s.forEach(function(s){var d=document.createElement('div');d.className='s-item';var dot=document.createElement('span');dot.className='s-dot';dot.style.background=col;d.appendChild(dot);d.appendChild(document.createTextNode(s));l.appendChild(d);});}
+}
+['bn','bt'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){draw(false);});});
+document.getElementById('bk').addEventListener('change',function(){draw(true);});
+draw(true);
+function copy(text,btn,label){var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent=label;},1800);};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(function(){btn.textContent='Select and copy';});else btn.textContent='Select and copy';}
+document.getElementById('copyEm').addEventListener('click',function(){copy('ridgecraftdigital@gmail.com',this,'Copy');});
+var f=document.getElementById('cf');
+f.addEventListener('submit',function(e){e.preventDefault();
+  var g=function(id){return document.getElementById(id).value.trim();};
+  var msg=document.getElementById('cmsg'),pv=document.getElementById('cprev'),cb=document.getElementById('ccopy');
+  if(!g('cn')||!g('cb')){msg.textContent='Add your name and business name.';return;}
+  var lines=['Hi Ridgecraft, I\'d like a free sample site.','Name: '+g('cn'),'Business: '+g('cb')];
+  if(g('cp'))lines.push('Phone: '+g('cp'));if(g('ct'))lines.push('Town: '+g('ct'));if(g('cw'))lines.push('About us: '+g('cw'));
+  pv.textContent=lines.join('\n');pv.classList.add('show');cb.style.display='flex';
+  msg.textContent='Copy this and text it to (423) 471-7871 or email ridgecraftdigital@gmail.com.';
+});
+document.getElementById('ccopy').addEventListener('click',function(){copy(document.getElementById('cprev').textContent,this,'Copy request');});
+})();
+</script>
+
+</body></html>
