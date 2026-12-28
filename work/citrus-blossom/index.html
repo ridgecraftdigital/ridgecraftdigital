@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Citrus Blossom Creations</title>
+<meta name="claude:search" content="Sample website for a permanent jewelry business. A yellow splash screen opens into a 3D walkthrough of the pop-up booth, where you build a bracelet and weld it closed. Below it: jewelry photos, how it works, parties and fundraisers, dates, questions, a booking form,.">
+<meta name="description" content="Permanent bracelets, anklets, rings, necklaces and body chains from Nikolette at Citrus Blossom Creations. Book one-on-one, a party or a fundraiser.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Belleza&family=Figtree:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#f8b912;--k:#17130c;--w:#fff;--g:#5c5340;--r:10px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Belleza,Optima,Candara,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:25px}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}
+img{display:block;max-width:100%}
+.in{max-width:1180px;margin:auto;padding:0 20px}.band{padding:clamp(64px,9vw,112px) 0}
+.yel{background:var(--y)}.blk{background:var(--k);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:var(--r);border:2px solid var(--k);background:var(--k);color:#fff;font:700 17px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}.btn.o{background:transparent;color:var(--k)}
+.blk .btn{background:var(--y);border-color:var(--y);color:var(--k)}
+:focus-visible{outline:3px solid #b3123a;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+#sample{background:var(--k);color:#fff;font-size:14px;line-height:1.35}#sample .in{display:flex;gap:4px 18px;align-items:center;justify-content:space-between;min-height:44px}
+#sample a{display:inline-flex;align-items:center;min-height:44px;flex:none}
+#stage{position:relative;height:calc(100svh - 44px);min-height:590px;max-height:1100px;background:var(--y);overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .5s}#cv.on{opacity:1}
+#stage header{position:absolute;z-index:6;top:0;left:0;right:0;pointer-events:none}
+#stage header .in{display:flex;align-items:center;justify-content:space-between;height:68px}
+#stage header a{pointer-events:auto}
+.logo{display:flex;align-items:center;gap:10px;font:400 30px/1 Sacramento,cursive;text-decoration:none;white-space:nowrap}.logo svg{width:38px;height:38px;flex:none}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:600;font-size:16px;padding:12px 0}nav a:hover{text-decoration:underline}
+#mb{display:none;pointer-events:auto;min-height:44px;padding:0 14px;border:2px solid var(--k);border-radius:var(--r);background:none;color:var(--k);font:700 16px Figtree,sans-serif;cursor:pointer}
+#stage.go header{background:var(--y)}
+@media(max-width:900px){#mb{display:block}nav{display:none;position:absolute;top:64px;right:14px;background:#fff;border-radius:var(--r);padding:8px 22px;flex-direction:column;gap:0;box-shadow:0 8px 30px #0004}nav.on{display:flex}nav a{min-height:46px;min-width:150px}.logo{font-size:27px;gap:8px}}
+#hi{position:absolute;z-index:2;inset:0;pointer-events:none;transition:opacity .45s}
+#hi>div{position:absolute}#hi a,#hi button{pointer-events:auto}
+#ht{left:max(20px,calc(50% - 570px));top:50%;width:min(470px,42%);transform:translateY(-62%)}
+#ht h1{font-size:clamp(40px,5.2vw,68px);line-height:1}#ht p{margin-top:18px;font-size:18px}
+#ha{left:max(20px,calc(50% - 570px));top:calc(50% + 150px);display:flex;gap:12px;flex-wrap:wrap}
+#stage.go #hi{opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+#card{position:absolute;z-index:3;left:max(20px,calc(50% - 570px));top:50%;transform:translateY(-50%);width:372px;background:#fff;border-radius:var(--r);padding:24px;opacity:0;visibility:hidden;transition:opacity .4s}
+#stage.go #card{opacity:1;visibility:visible;transition:opacity .4s .7s}
+#card h2{font-size:34px}#card p{margin-top:10px;font-size:16px;line-height:1.45}
+#step{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px}
+#dots{display:flex}#dots button{width:26px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+#dots i{width:11px;height:11px;border-radius:50%;border:2px solid var(--k);transition:background .2s}#dots [aria-current=true] i{background:var(--k)}
+#step .btn{padding:10px 18px}
+#ex{margin-top:14px}#ex fieldset{border:0;padding:0;margin:0 0 8px;display:flex;gap:6px;align-items:center}#ex legend{float:left;width:62px;padding:0;font-weight:700;font-size:15px}
+#ex label{flex:1;position:relative;cursor:pointer}#ex input[type=radio]{position:absolute;opacity:0;inset:0}
+#ex label span{display:grid;place-items:center;min-height:44px;border:2px solid #d9d2c1;border-radius:var(--r);font-size:15px;font-weight:600;text-align:center;line-height:1.1}
+#ex input:checked+span{background:var(--y);border-color:var(--k)}#ex input:focus-visible+span{outline:3px solid #b3123a;outline-offset:2px}
+#acts{display:flex;gap:8px;margin-top:12px}#acts .btn{flex:1;padding:8px 10px;font-size:16px}#acts .w{background:#b3123a;border-color:#b3123a}
+.hot{position:absolute;z-index:2;left:0;top:0;min-height:44px;padding:0 14px;border:0;border-radius:22px;background:#fff;color:var(--k);font:700 15px/1 Figtree,sans-serif;cursor:pointer;box-shadow:0 3px 14px #0005;opacity:0;visibility:hidden;transition:opacity .3s}
+.hot.on{opacity:1;visibility:visible}.hot:hover{background:var(--k);color:#fff}
+#season{position:absolute;z-index:3;right:20px;bottom:18px;background:#fff;border:0;border-radius:22px;padding:0 16px;min-height:44px;font:600 15px Figtree,sans-serif;cursor:pointer;color:var(--k);opacity:0;visibility:hidden}#stage.go #season{opacity:1;visibility:visible}
+#stage:not([data-at='1']) #season{display:none}#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:2}
+#stage.flat{background:var(--y) url(booth.jpg) 78% 100%/auto 88% no-repeat}#stage.flat #cv,#stage.flat .hot,#stage.flat #season,#stage.flat #enter{display:none}
+@media(max-width:430px){.logo{font-size:min(6.2vw,24px)!important;gap:7px!important}.logo svg{width:32px;height:32px}}
+@media(max-width:360px){.logo{font-size:17px!important}#ex legend{width:46px!important}#ex label span{font-size:13.5px!important}#card{padding:14px!important}#sample span{display:none}}
+@media(max-width:820px){#stage{min-height:660px}
+ #ht{left:20px;right:20px;width:auto;top:74px;transform:none}#ht h1{font-size:clamp(36px,10.6vw,56px)}#ht p{margin-top:10px;font-size:16px;line-height:1.4}
+ #ha{left:20px;right:20px;top:auto;bottom:20px;flex-direction:column;gap:10px}
+ #card{left:10px;right:10px;width:auto;top:auto;bottom:10px;transform:none;padding:16px}#card h2{font-size:28px}#card p{margin-top:6px;font-size:15.5px;line-height:1.4}#step{margin-top:12px}
+ #ex{margin-top:10px}#ex fieldset{margin-bottom:6px}
+ #season{right:10px;top:78px;bottom:auto}#dots button{width:22px}
+ #stage.flat{background-size:100% auto;background-position:50% 70%}
+}
+</style>
+<div id="sample"><div class="in"><span>Sample built by Ridgecraft Digital, not live yet</span><a href="https://ridgecraftdigital.com/#work">Back to Ridgecraft</a></div></div>
+<section id="stage" aria-label="3D walkthrough of the booth">
+ <canvas id="cv" role="img" aria-label="3D model of the Citrus Blossom Creations pop-up booth: white canopy, chain rack, welding counter and jewelry table"></canvas>
+ <header><div class="in"><a class="logo" href="#stage"><svg viewBox="-50 -50 100 100" aria-hidden="true"><g id="lemon"></g></svg><span>Citrus Blossom Creations</span></a>
+ <button id="mb" aria-expanded="false" aria-controls="nv">Menu</button><nav id="nv" aria-label="Main"><a href="#jewelry">Jewelry</a><a href="#how">How it works</a><a href="#parties">Parties</a><a href="#dates">Dates</a><a href="#questions">Questions</a><a href="#book">Book</a></nav></div></header>
+ <div id="hi"><div id="ht"><h1>Permanent jewelry, welded on while you wait</h1><p>Bracelets, anklets, rings and necklaces by Nikolette. Call or text <a href="tel:+13212312730" style="white-space:nowrap">321-231-2730</a>.</p></div>
+ <div id="ha"><button class="btn" id="enter">Step inside the booth</button><a class="btn o" href="#book">Book a time</a></div></div>
+ <div id="card" aria-live="polite"><h2 id="ct"></h2><p id="cp"></p><div id="ex"></div><div id="step"><button class="btn o" id="back">Back</button><div id="dots"></div><button class="btn" id="next">Next</button></div></div>
+ <button id="season">Show everyday setup</button><div id="flash"></div>
+</section>
+
+<style>
+#jewelry .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 24px;margin-top:44px}
+#jewelry article{grid-column:span 2}
+#jewelry .ph{overflow:hidden;aspect-ratio:4/4.7;border-radius:999px 999px var(--r) var(--r);background:#eee3c8}
+#jewelry img{width:100%;height:100%;object-fit:cover;transition:transform .4s}#jewelry article:hover img{transform:scale(1.025)}
+#jewelry h3{margin:18px 0 6px}#jewelry p{color:var(--g)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 60px;align-items:end}
+@media(max-width:760px){.head{grid-template-columns:1fr}#jewelry article{grid-column:span 3}#jewelry .grid{gap:34px 14px}#jewelry h3{font-size:22px;margin:12px 0 4px}#jewelry p{font-size:16px;line-height:1.4}}
+</style>
+<section id="jewelry" class="band"><div class="in"><div class="head"><h2>Bracelets, anklets, rings and more</h2><p>Every piece is sized on you, then welded closed, so there is no clasp to fight with. Photos are from Nikolette's Instagram.</p></div><div class="grid" id="jg"></div></div></section>
+
+<style>
+#how .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px 64px;align-items:center}
+#how img{border-radius:999px 999px var(--r) var(--r);aspect-ratio:1/1.12;object-fit:cover;width:100%;height:auto}
+#how ol{list-style:none;margin:34px 0 36px;padding:0;position:relative}
+#how li{position:relative;padding:0 0 26px 40px}#how li:last-child{padding-bottom:0}
+#how li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;border:4px solid var(--y);box-sizing:border-box}
+#how li:not(:last-child)::after{content:"";position:absolute;left:8px;top:24px;bottom:-4px;width:4px;background:var(--y)}
+#how li p{color:#d8d0bd;margin-top:5px}
+@media(max-width:820px){#how .in{grid-template-columns:1fr}}
+</style>
+<section id="how" class="band blk"><div class="in"><div><h2>How it works</h2><ol>
+<li><h3>Pick a chain</h3><p>Hold chains from the rack against your skin and add a stone or a charm if you like.</p></li>
+<li><h3>Get it sized</h3><p>Nikolette measures the chain on you, snug or loose, and cuts it to fit.</p></li>
+<li><h3>Close the weld</h3><p>A quick spark from a small welder joins the last link while a guard covers your skin.</p></li>
+<li><h3>Wear it home</h3><p>There is no clasp. If it ever has to come off, scissors or wire cutters go through the small joining ring.</p></li></ol>
+<a class="btn" href="#book">Book a time</a></div><img src="booth.jpg" alt="Nikolette's booth: white canopy, yellow Permanent Jewelry sign, wood counter and a rack of chains" width="1096" height="1122" loading="lazy"></div></section>
+
+<style>
+#parties .g{margin-top:44px;border-top:2px solid var(--k)}
+#parties article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 220px;gap:8px 40px;align-items:center;padding:26px 0;border-bottom:2px solid var(--k)}
+#parties h3{font-size:30px}
+@media(max-width:820px){#parties article{grid-template-columns:1fr}#parties .btn{margin-top:10px}}
+</style>
+<section id="parties" class="band yel"><div class="in"><h2>Ways to book Nikolette</h2><div class="g" id="pg"></div></div></section>
+
+<style>
+#dates .in,#questions .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:30px 64px;align-items:start}
+#dates p,#questions .in>div>p{margin-top:14px;color:var(--g)}
+#dl{list-style:none;margin:0;padding:0}#dl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid #d9d2c1}#dl li:first-child{padding-top:0}
+#dl b{font:400 44px/1 Belleza,sans-serif;display:block}#dl time{background:var(--y);border-radius:var(--r);text-align:center;padding:10px 4px;font-weight:700;font-size:15px}
+#dates #dl p{margin-top:4px}
+details{border-bottom:1px solid #d9d2c1}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:64px;padding:12px 0;font-weight:700;font-size:18px;line-height:1.3}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 30px/1 Figtree,sans-serif;flex:none}details[open] summary::after{content:"\2013"}details p{padding:0 30px 20px 0;color:var(--g)}
+#questions{padding-top:0}
+@media(max-width:820px){#dates .in,#questions .in{grid-template-columns:1fr}#dl li{grid-template-columns:80px minmax(0,1fr)}#dl b{font-size:36px}}
+</style>
+<section id="dates" class="band"><div class="in"><div><h2>Where to find the booth</h2><p>Sample dates. Nikolette's real pop-ups go here, each with a town and an address.</p></div><ul id="dl"></ul></div></section>
+<section id="questions" class="band"><div class="in"><div><h2>Questions</h2><p>General answers about permanent jewelry. Nikolette should check each one before launch.</p></div><div id="ql"></div></div></section>
+
+<style>
+#book .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px 64px;align-items:start}
+#book .big{display:inline-block;font:400 clamp(38px,5vw,56px)/1 Belleza,sans-serif;margin:22px 0 14px;text-decoration:none}
+form{background:#fff;border-radius:var(--r);padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label,.fl{display:grid;gap:6px;font-weight:700;font-size:15px}.full{grid-column:1/-1}
+input:not([type=radio]),select,textarea{width:100%;min-height:50px;font:400 16px/1.4 Figtree,sans-serif;color:var(--k);background:#fff;border:2px solid #b9b09a;border-radius:var(--r);padding:11px 12px}
+textarea{min-height:104px;resize:vertical}
+#out{grid-column:1/-1;border-top:1px solid #d9d2c1;padding-top:16px}#out pre{font:400 16px/1.5 Figtree,sans-serif;white-space:pre-wrap;margin:8px 0 14px}#out .row{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:820px){#book .in{grid-template-columns:1fr}form{grid-template-columns:1fr}form .btn,#out .btn{width:100%}}
+footer{padding:44px 0}footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}footer a:not(.logo){display:inline-flex;min-height:44px;align-items:center;margin-right:22px}
+</style>
+<section id="book" class="band yel"><div class="in"><div><h2>Book a time</h2><a class="big" href="tel:+13212312730">321-231-2730</a><p>Call, text, or fill this in and it writes the text message for you. You can also message <a href="https://www.instagram.com/citrusblossomcreations/">@citrusblossomcreations</a> on Instagram.</p></div>
+<form id="bf"><label>Your name<input id="f-name" name="name" autocomplete="name" required></label><label>What for<select id="f-type" name="type"><option>One-on-one appointment</option><option>Girls' night or birthday</option><option>Fundraiser</option><option>Pop-up at my event</option></select></label>
+<label>Preferred date<input id="f-date" name="date" type="date"></label><label>How many people<input id="f-n" name="n" type="number" min="1" max="500" value="1" inputmode="numeric"></label>
+<label class="full">What would you like?<textarea id="f-note" name="note" placeholder="Bracelet, anklet, matching rings..."></textarea></label><button class="btn full">Write my text to Nikolette</button><div id="out" hidden aria-live="polite"></div></form></div></section>
+<footer class="blk"><div class="in"><a class="logo" href="#stage"><svg viewBox="-50 -50 100 100" aria-hidden="true"><use href="#lemon"/></svg><span>Citrus Blossom Creations</span></a><div><a href="tel:+13212312730">321-231-2730</a><a href="https://www.instagram.com/citrusblossomcreations/">Instagram</a><a href="#book">Book a time</a></div></div></footer>
+
+
+
+
+<style>#bar{position:fixed;z-index:9;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 14px;background:#fff;border-top:1px solid #d9d2c1;transform:translateY(110%);transition:transform .25s}#bar a{flex:1}@media(max-width:820px){#bar{display:flex}#bar.on{transform:none}body{padding-bottom:72px}}</style>
+<div id="bar"><a class="btn o" href="tel:+13212312730">Call</a><a class="btn" href="#book">Book a time</a></div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Citrus Blossom Creations","description":"Permanent jewelry: bracelets, anklets, rings, necklaces and body chains","telephone":"+1-321-231-2730","sameAs":["https://www.instagram.com/citrusblossomcreations/"]}</script>
+<script>{
+const $=i=>document.getElementById(i);
+// lemon slice mark
+{let s='<circle r="46" fill="#17130c"/><circle r="43" fill="#f8b912"/><circle r="37" fill="#fff"/>';for(let i=0;i<9;i++)s+=`<path transform="rotate(${i*40})" d="M0-5L8-29.5Q0-37-8-29.5Z" fill="#f8b912" stroke="#f8b912" stroke-width="2" stroke-linejoin="round"/>`;$('lemon').innerHTML=s}
+$('jg').innerHTML=[['stack','Bracelet stacks','Several chains worn together, with a stone in the middle if you want one.','50% 50%','Layered gold-tone chain bracelet with a square stone'],['anklet','Anklets and foot chains','A single anklet, or one that runs down to the toe.','40% 60%','Beaded gold-tone foot chain'],['rings','Chain rings','Soft chain rings. This pair is a mother and daughter match with moissanite.','60% 60%','Two hands wearing matching chain rings with small stones'],['hand','Hand chains','A bracelet joined to a chain ring across the back of the hand.','50% 70%','Hand chain worn over bright green water'],['body','Necklaces and body chains','From one fine necklace to a full drape over a top.','30% 60%','Long body chain worn over a black top and denim jacket'],['bangle','Bangles','A slim solid band for people who want something plain.','100% 50%','Slim silver-tone bangle on a wrist']].map(([f,t,p,o,a])=>`<article><div class="ph"><img src="${f}.jpg" alt="${a}" style="object-position:${o}" loading="lazy"></div><h3>${t}</h3><p>${p}</p></article>`).join('');
+$('pg').innerHTML=[['One-on-one appointment','Just you, or you and a friend, with time to try chains and plan a stack.','Book an appointment'],["Girls' night or birthday",'Nikolette brings the chains and the welder to your party and everyone leaves with a piece.','Book a party'],['Fundraiser','Host a jewelry table for your school, team or cause. Ask how the give-back works.','Plan a fundraiser'],['Pop-up at my event','Markets, shop openings and seasonal events. The full booth you just walked through comes too.','Request the booth']].map(([t,p,b],i)=>`<article><h3>${t}</h3><p>${p}</p><a class="btn" href="#book" data-t="${i}">${b}</a></article>`).join('');
+$('pg').onclick=e=>{const b=e.target.closest('[data-t]');if(b)$('f-type').selectedIndex=b.dataset.t};
+{const d=new Date(),M='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');d.setDate(d.getDate()+(6-d.getDay()+7)%7+7);
+$('dl').innerHTML=[['Weekend market','Sample: 10 am to 3 pm, town and address here'],['Boutique pop-up','Sample: 12 to 4 pm, shop name and address here'],['School fundraiser night','Sample: 5 to 8 pm, school name here']].map(([t,p],i)=>{const x=new Date(d);x.setDate(d.getDate()+i*14);return`<li><time><b>${x.getDate()}</b>${M[x.getMonth()]}</time><div><h3>${t}</h3><p>${p}</p></div></li>`}).join('')}
+const QA=[['Does it hurt?','It should not. The spark goes into the metal ring, not your skin, and a guard sits between the two.'],['How do you take it off?','Cut the small joining ring with scissors or wire cutters, and keep the chain. It can usually be welded back on with a new ring.'],['Can I wear it through airport security?','Fine jewelry usually stays on through airport screening. The officer has the final say.'],['What if I need an MRI or surgery?','Tell the medical team before the appointment. They may ask you to take it off first, so plan to have it cut.'],['What if I have a metal allergy?','Say so before you choose a chain and ask exactly what metal it is made of.'],['What if I have a pacemaker or implant?','Tell Nikolette before you sit down, and ask your doctor first. Welders use an electrical pulse, so this one matters.'],['How much does it cost?','It depends on the chain, the length and any add-ons. Nikolette\'s price list goes here.']];
+$('ql').innerHTML=QA.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+{const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:QA.slice(0,6).map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))});document.head.append(s)}
+const copy=async(b,t)=>{const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Press and hold the text to copy'}setTimeout(()=>b.textContent=o,1800)};
+$('bf').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),d=v('f-date'),day=d?new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):'';
+const t=`Hi Nikolette, this is ${v('f-name')}. I'd like to book: ${v('f-type')}${day?` on ${day}`:''}, ${v('f-n')||1} ${(v('f-n')||1)==1?'person':'people'}.${v('f-note')?' '+v('f-note'):''}`;
+const o=$('out');o.hidden=false;o.innerHTML='<strong>Your message. It has not been sent yet.</strong><pre></pre><div class="row"><a class="btn">Open in Messages</a><button type="button" class="btn o">Copy message</button></div>';
+o.querySelector('pre').textContent=t;o.querySelector('a').href='sms:+13212312730?&body='+encodeURIComponent(t);o.querySelector('button').onclick=x=>copy(x.target,t)};
+const stage=$('stage');const bio=new IntersectionObserver(([e])=>$('bar').classList.toggle('on',!e.isIntersecting));bio.observe(stage);
+$('mb').onclick=()=>$('mb').setAttribute('aria-expanded',$('nv').classList.toggle('on'));$('nv').onclick=()=>{$('nv').classList.remove('on');$('mb').setAttribute('aria-expanded','false')};
+}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="booth.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#bf input,#bf textarea,#bf select').forEach(e=>was[e.id]=v(e)));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;if(e.value!==b)e.value=c}})})</script>
+</body></html>

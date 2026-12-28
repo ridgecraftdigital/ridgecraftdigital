@@ -81,10 +81,10 @@ textarea{min-height:110px;resize:vertical}
 .s-dot{width:10px;height:10px;border-radius:50%}
 .s-call{margin:0 14px 14px;padding:12px;border-radius:9px;color:#fff;text-align:center;font-weight:700}
 /* work */
-.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
 .wcard{display:flex;flex-direction:column;min-width:0;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:var(--card);text-decoration:none;transition:transform .2s ease,border-color .2s ease}
 .wcard:hover{transform:translateY(-2px);border-color:var(--rule2)}
-.wprev{aspect-ratio:16/8;display:flex;align-items:flex-end;padding:20px;color:#fff;position:relative;overflow:hidden}
+.wprev{aspect-ratio:16/9;display:flex;align-items:flex-end;padding:20px;color:#fff;position:relative;overflow:hidden}
 .wprev b{font:900 26px/1 var(--display);font-stretch:110%;position:relative}
 .wprev i{position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;border-radius:50%;opacity:.25;background:#fff;transition:transform .5s ease}
 .wcard:hover .wprev i{transform:scale(1.05)}
@@ -221,11 +221,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 <section id="work" style="background:#ece8de"><div class="wrap">
   <h2>Samples we've built</h2>
-  <p class="sub">Each of these was made for a real local business before they paid anything. Tap one to look around.</p>
+  <p class="sub">Each one was built by hand for a real local business, around what makes that business different. Tap one to look around.</p>
   <div class="work">
-        <a class="wcard" href="#" data-sample="doubles" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#2f6b34,#7aa257)"><i></i><b>Double S Mowing</b></div><div class="wbody"><span class="tagline">Lawn care, Greeneville · sample</span><p>A mower lays fresh stripes across the lawn, and a yard planner turns into a ready-to-send text.</p><span class="go">Open sample</span></div></a>
-    <a class="wcard" href="#" data-sample="martinez" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#14213d,#1d3461)"><i style="background:#e2711d"></i><b>Martinez Handyman</b></div><div class="wbody"><span class="tagline">Handyman, Morristown · sample</span><p>A blueprint house draws itself, then marks the jobs. Customers build their whole job list room by room.</p><span class="go">Open sample</span></div></a>
-    <a class="wcard" href="#" data-sample="davestlc" target="_blank" rel="noopener"><div class="wprev" style="background:linear-gradient(135deg,#5a3d28,#8a4b2a)"><i style="background:#7aa257"></i><b>Dave's TLC</b></div><div class="wbody"><span class="tagline">Landscaping, Morristown · sample</span><p>A yard that changes with the seasons you tap, showing what gets done in spring, summer, fall and winter.</p><span class="go">Open sample</span></div></a>
+    <a class="wcard" href="/work/cold-ambition/"><div class="wprev" style="background:#0b0d10 url('/work/cold-ambition/img/g-detail-logo.jpg') center/cover no-repeat"></div><div class="wbody"><span class="tagline">Gym and activewear brand · sample</span><h3 style="font-size:24px;font-weight:800;margin-top:6px">Cold Ambition</h3><p>The logo freezes in a block of ice that cracks open into the store, with a spinning shipping globe and a frost-wipe product reveal.</p><span class="go">Open sample</span></div></a>
+    <a class="wcard" href="/work/citrus-blossom/"><div class="wprev" style="background:#f8b912 url('/work/citrus-blossom/booth.jpg') center 35%/cover no-repeat"></div><div class="wbody"><span class="tagline">Permanent jewelry pop-up · sample</span><h3 style="font-size:24px;font-weight:800;margin-top:6px">Citrus Blossom Creations</h3><p>Step inside a 3D model of her pop-up booth, build a bracelet and weld it closed, then book a time in a couple of taps.</p><span class="go">Open sample</span></div></a>
   </div>
 </div></section>
 
@@ -296,8 +295,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 <script>
 (function(){
-var SAMPLES={doubles:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#double-s-mowing',martinez:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#martinez-handyman',davestlc:'https://claude.ai/artifact/Xy681igAuqZwMT3R1cnJDs#daves-tlc'};
-document.querySelectorAll('[data-sample]').forEach(function(a){var u=SAMPLES[a.dataset.sample];if(u)a.href=u;else{a.removeAttribute('target');a.href='#contact';}});
 var K={
  clean:{h:'House cleaning in',p:'Homes and cabins, cleaned top to bottom.',s:['Standard cleaning','Deep cleaning','Cabin turnovers','Move-in and move-out']},
  lawn:{h:'Lawn care in',p:'Mowing, edging and cleanups on your schedule.',s:['Weekly mowing','Edging and trimming','Leaf cleanup','Mulch and beds']},
