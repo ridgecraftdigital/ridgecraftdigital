@@ -205,8 +205,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
       <div class="row2">
         <div class="fld"><label class="f" for="bt">Town</label><input id="bt" value="Sevierville" maxlength="28"></div>
         <div class="fld"><label class="f" for="bk">What you do</label><select id="bk">
-          <option value="clean">House and cabin cleaning</option><option value="lawn">Lawn care</option><option value="tree">Tree service</option><option value="handy">Handyman</option><option value="wash">Pressure washing</option><option value="paint">Painting</option></select></div>
+          <option value="clean">House and cabin cleaning</option><option value="lawn">Lawn care</option><option value="tree">Tree service</option><option value="handy">Handyman</option><option value="wash">Pressure washing</option><option value="paint">Painting</option><option value="other">Other</option></select></div>
       </div>
+      <div class="fld" id="otherWrap" style="margin-top:16px" hidden><label class="f" for="bo">Your business type</label><input id="bo" placeholder="Dog grooming, roofing, bakery..." maxlength="30"></div>
       <div class="fld"><span class="f" style="font:600 14px var(--body);display:block;margin-bottom:8px">Main color</span><div class="sw" id="sw" role="group" aria-label="Main color"></div></div>
       <p style="color:var(--muted);font-size:14px;margin-top:6px">Made-up example names only. Your real sample uses your services, photos and phone number.</p>
     </div>
@@ -302,7 +303,8 @@ var K={
  tree:{h:'Tree service in',p:'Removal, trimming and storm cleanup.',s:['Tree removal','Trimming','Storm cleanup','Stump grinding']},
  handy:{h:'Home repairs in',p:'The small jobs on your list, done right.',s:['Drywall and paint','Doors and locks','Fixtures','Mounting']},
  wash:{h:'Pressure washing in',p:'Houses, driveways and decks, back to clean.',s:['House washing','Driveways','Decks and fences','Roof washing']},
- paint:{h:'Painting in',p:'Interior and exterior, with clean lines.',s:['Interior painting','Exterior painting','Cabinets','Deck staining']}
+ paint:{h:'Painting in',p:'Interior and exterior, with clean lines.',s:['Interior painting','Exterior painting','Cabinets','Deck staining']},
+ other:{h:'',p:'Local, trusted and easy to reach.',s:['Your main service','Your second service','Your third service','Free quotes']}
 };
 var COLORS=['#2f6b34','#1d3461','#8a4b2a','#0f766e','#b42318','#14211f'];var col=COLORS[0];
 var sw=document.getElementById('sw');
@@ -311,11 +313,12 @@ COLORS.forEach(function(c,i){var b=document.createElement('button');b.type='butt
 var last='';
 function initials(n){var w=n.trim().split(/\s+/).filter(Boolean);return ((w[0]||'')[0]||'')+((w[1]||'')[0]||'');}
 function draw(rebuild){
-  var n=document.getElementById('bn').value.trim()||'Your Business',t=document.getElementById('bt').value.trim()||'Your Town',k=K[document.getElementById('bk').value];
+  var n=document.getElementById('bn').value.trim()||'Your Business',t=document.getElementById('bt').value.trim()||'Your Town',kv=document.getElementById('bk').value,k=K[kv];
+  var ot=document.getElementById('bo').value.trim();document.getElementById('otherWrap').hidden=kv!=='other';
   document.getElementById('sname').textContent=n;
   var m=document.getElementById('smark');m.textContent=initials(n).toUpperCase();m.style.background=col;
   document.getElementById('shero').style.background=col;
-  document.getElementById('sh').textContent=k.h+' '+t;
+  document.getElementById('sh').textContent=kv==='other'?((ot?ot.charAt(0).toUpperCase()+ot.slice(1):'Your business')+' in '+t):(k.h+' '+t);
   document.getElementById('sp').textContent=k.p;
   document.getElementById('sbtn').style.color=col;
   document.getElementById('scall').style.background=col;
@@ -323,8 +326,8 @@ function draw(rebuild){
   if(rebuild!==false||key!==last){last=key;var l=document.getElementById('slist');l.textContent='';
     k.s.forEach(function(s){var d=document.createElement('div');d.className='s-item';var dot=document.createElement('span');dot.className='s-dot';dot.style.background=col;d.appendChild(dot);d.appendChild(document.createTextNode(s));l.appendChild(d);});}
 }
-['bn','bt'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){draw(false);});});
-document.getElementById('bk').addEventListener('change',function(){draw(true);});
+['bn','bt','bo'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){draw(false);});});
+document.getElementById('bk').addEventListener('change',function(){draw(true);if(this.value==='other')document.getElementById('bo').focus();});
 draw(true);
 function copy(text,btn,label){var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent=label;},1800);};
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done).catch(function(){btn.textContent='Select and copy';});else btn.textContent='Select and copy';}
