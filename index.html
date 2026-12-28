@@ -274,7 +274,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <div class="contact">
     <div>
       <p class="sub" style="margin-top:0">Call, text or email. Tell us your business name and town, and we'll send back a sample.</p>
-      <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:4234717871">(423) 471-7871</a></div>
+      <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Lofton <a href="tel:4236089732">(423) 608-9732</a> · Skylar <a href="tel:4232370486">(423) 237-0486</a></span></div>
       <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span id="em">ridgecraftdigital@gmail.com</span><button class="copybtn" type="button" id="copyEm">Copy</button></div>
       <div class="cline"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>PO Box 399, Newport, TN 37821</div>
     </div>
@@ -290,8 +290,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><div><strong style="color:#fff">Ridgecraft Digital</strong><br>Lofton Ford and Skylar Hall · Newport, Tennessee</div><div>(423) 471-7871 · ridgecraftdigital@gmail.com</div></div></footer>
-<div class="callbar"><a class="btn" href="tel:4234717871">Call or text</a><a class="btn ghost" href="#contact">Free sample</a></div>
+<footer><div class="wrap"><div><strong style="color:#fff">Ridgecraft Digital</strong><br>Lofton Ford and Skylar Hall · Newport, Tennessee</div><div>Lofton (423) 608-9732 · Skylar (423) 237-0486 · ridgecraftdigital@gmail.com</div></div></footer>
+<div class="callbar"><a class="btn" href="tel:4236089732">Call or text</a><a class="btn ghost" href="#contact">Free sample</a></div>
 
 <script>
 (function(){
@@ -336,7 +336,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
   var lines=['Hi Ridgecraft, I\'d like a free sample site.','Name: '+g('cn'),'Business: '+g('cb')];
   if(g('cp'))lines.push('Phone: '+g('cp'));if(g('ct'))lines.push('Town: '+g('ct'));if(g('cw'))lines.push('About us: '+g('cw'));
   pv.textContent=lines.join('\n');pv.classList.add('show');cb.style.display='flex';
-  msg.textContent='Copy this and text it to (423) 471-7871 or email ridgecraftdigital@gmail.com.';
+  msg.textContent='Copy this and text it to Lofton at (423) 608-9732 or Skylar at (423) 237-0486, or email ridgecraftdigital@gmail.com.';
 });
 document.getElementById('ccopy').addEventListener('click',function(){copy(document.getElementById('cprev').textContent,this,'Copy request');});
 })();
