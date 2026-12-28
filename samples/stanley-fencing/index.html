@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Stanley Fencing | Sevierville, TN</title>
+<meta name="description" content="Fences and custom gates in Sevierville, TN since 2005. BBB A+ accredited. Free quotes. Call (865) 670-2844.">
+<meta property="og:title" content="Stanley Fencing | Sevierville, TN">
+<meta property="og:description" content="Fences and custom gates since 2005. Free quotes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f3a2b'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23d98c3f'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f3a2b;--navy2:#2a4b38;--orange:#d98c3f;--orange-d:#b06a24;
+  --paper:#f6f2ea;--ink:#1b2330;--muted:#55606f;--line:#e2ddd3;--white:#fff;
+  --r:14px;--gut:max(20px,env(safe-area-inset-left,0px));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Source Sans 3",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;line-height:1.05;margin:0 0 .4em;letter-spacing:.01em}
+h2{font-size:clamp(2rem,5vw,2.8rem);margin-top:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--gut);padding-right:max(20px,env(safe-area-inset-right,0px))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--orange);color:#1b1206}
+.btn-main:hover{background:#e89c52;box-shadow:0 6px 18px rgba(217,140,63,.35)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+svg.i{width:20px;height:20px;flex:none}
+
+/* sample bar */
+.sample{background:#fff3e4;color:#5a3410;font-size:.92rem;text-align:center;padding:8px var(--gut)}
+.sample a{font-weight:700}
+
+/* nav */
+nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Condensed",Arial,sans-serif;font-size:1.5rem;font-weight:700;letter-spacing:.02em}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:9px;background:var(--orange);color:var(--navy);font-size:1.4rem}
+.links{display:flex;gap:22px;align-items:center}
+.links a.t{text-decoration:none;opacity:.85;font-weight:600}
+.links a.t:hover{opacity:1}
+.links .btn{min-height:42px;padding:0 18px;font-size:.98rem}
+@media(max-width:820px){.links a.t{display:none}}
+@media(max-width:520px){.links .btn{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;min-height:calc(100svh - 100px);display:flex;align-items:center}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:32px 32px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:56px}
+.hero h1{font-size:clamp(2.8rem,8vw,5rem)}
+.hero h1 span{color:var(--orange)}
+.hero p.lead{font-size:1.2rem;max-width:34ch;color:#d6dde8;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
+.facts li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;font-weight:600;font-size:.95rem}
+.facts li strong{color:var(--orange)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.house{width:100%;max-width:460px;justify-self:center}
+.hero-in{animation:up .7s ease-out both}
+.house{animation:up .9s .15s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.house{max-width:300px;order:-1}.hero{min-height:auto}}
+
+/* tape divider */
+.tape{height:34px;background:repeating-linear-gradient(90deg,#c58a52 0 22px,#a86f3c 22px 24px,transparent 24px 30px),#1f3a2b;position:relative}
+.tape:before,.tape:after{content:"";position:absolute;left:0;right:0;height:5px;background:#8c5a2e}.tape:before{top:8px}.tape:after{bottom:8px}
+
+section{padding:80px 0}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 32px;font-size:1.1rem}
+
+/* services checklist */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.svc{grid-template-columns:1fr}}
+.job{position:relative;background:var(--white);border:2px solid var(--line);border-radius:var(--r);padding:22px 22px 20px;cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s;display:block}
+.job:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,38,63,.08)}
+.job input{position:absolute;opacity:0;pointer-events:none}
+.job .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.job h3{font-size:1.7rem;margin:0}
+.job .box{width:30px;height:30px;border-radius:8px;border:2px solid #b9c0ca;display:grid;place-items:center;flex:none;transition:.15s}
+.job .box svg{opacity:0;width:18px;height:18px}
+.job input:checked ~ .top .box{background:var(--orange);border-color:var(--orange)}
+.job input:checked ~ .top .box svg{opacity:1}
+.job:has(input:checked){border-color:var(--orange)}
+.job input:focus-visible ~ .top .box{outline:3px solid var(--orange);outline-offset:3px}
+.job ul{margin:0;padding-left:1.1em;color:var(--muted)}
+.picked{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.picked span{color:var(--muted)}
+
+/* work */
+.work{background:var(--white)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ph{aspect-ratio:4/3;border-radius:var(--r);border:2px dashed #c9c2b4;background:var(--paper) repeating-linear-gradient(45deg,transparent 0 14px,rgba(20,38,63,.035) 14px 28px);display:grid;place-items:center;text-align:center;color:var(--muted);font-weight:600;padding:12px;font-size:.95rem}
+.ph svg{width:34px;height:34px;display:block;margin:0 auto 6px;color:var(--orange)}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.revs{grid-template-columns:1fr}}
+.rev{background:var(--white);border-radius:var(--r);padding:24px;border:1px solid var(--line)}
+.stars{color:var(--orange);letter-spacing:2px;font-size:1.1rem}
+.rev p{margin:.5em 0 .8em;font-size:1.08rem}
+.rev small{color:var(--muted)}
+.score{display:flex;align-items:baseline;gap:12px;margin-bottom:24px}
+.score b{font-family:"Barlow Condensed",Arial,sans-serif;font-size:3.4rem;color:var(--navy)}
+
+/* book */
+.book{background:var(--navy);color:#fff}
+.book .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+@media(max-width:860px){.book .grid{grid-template-columns:1fr}}
+.book .sub{color:#c9d2df}
+.hours{list-style:none;padding:0;margin:0 0 24px;max-width:340px}
+.hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.hours li.off{color:#8d99ab}
+.hours li.today{color:var(--orange);font-weight:700}
+.contact-lines{display:grid;gap:12px;max-width:340px}
+.contact-lines .btn{width:100%}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:26px;display:grid;gap:16px}
+form h3{font-size:1.9rem;margin:0}
+label{font-weight:700;display:block;margin-bottom:6px}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#fbfaf7;min-height:48px}
+input:focus,textarea:focus{border-color:var(--orange);outline:none}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.days{display:flex;flex-wrap:wrap;gap:8px}
+.days button{min-height:44px;min-width:56px;padding:0 14px;border-radius:10px;border:2px solid var(--line);background:#fbfaf7;font:inherit;font-weight:700;cursor:pointer}
+.days button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.days button:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.note{font-size:.92rem;color:var(--muted);margin:0}
+.thanks{background:#eaf6ec;border:1px solid #b9dfc0;color:#1f5b2b;padding:14px;border-radius:10px}
+
+footer{background:#14271d;color:#9fb0c6;padding:32px 0 100px;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+
+/* mobile call bar */
+.callbar{display:none}
+@media(max-width:720px){
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(20,39,29,.96);backdrop-filter:blur(6px)}
+  .callbar .btn{min-height:48px;padding:0 10px}
+  .callbar .btn-ghost{color:#fff}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.revs.revs2{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.revs.revs2{grid-template-columns:1fr}}
+/* fence picker */
+.picker{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:stretch}
+@media(max-width:860px){.picker{grid-template-columns:1fr}}
+.types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:420px){.types{grid-template-columns:1fr}}
+.type{background:var(--white);border:2px solid var(--line);border-radius:var(--r);padding:16px 18px;text-align:left;font:inherit;cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s;color:var(--ink);min-height:44px}
+.type:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,58,43,.08)}
+.type[aria-pressed=true]{border-color:var(--orange);background:#fff8f0}
+.type b{display:block;font-family:"Barlow Condensed",Arial,sans-serif;font-size:1.5rem;line-height:1.1}
+.type span{color:var(--muted);font-size:.95rem}
+.preview{background:var(--navy);border-radius:var(--r);color:#fff;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.preview svg{width:100%;height:auto;display:block}
+.preview h3{font-size:1.8rem;margin:0}
+.preview p{margin:0;color:#cfdcd3}
+.len{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.len label{font-weight:700}
+.len input{width:110px;min-height:48px;font:inherit;padding:0 12px;border-radius:10px;border:2px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff}
+.len input:focus{border-color:var(--orange);outline:none}
+.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);border-radius:10px;padding:6px 12px;font-weight:700}
+</style>
+</head>
+<body>
+
+<div class="sample">Sample built by <a href="https://ridgecraftdigital.com">Ridgecraft Digital</a> for Stanley Fencing. Every word, photo and color can be changed.</div>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>S</b>Stanley Fencing</a>
+    <div class="links">
+      <a class="t" href="#fences">Fences</a>
+      <a class="t" href="#reviews">Reviews</a>
+      <a class="t" href="#quote">Hours</a>
+      <a class="btn btn-main" href="#quote">Get a free quote</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-in">
+      <h1>Fences and custom gates in <span>Sevierville</span></h1>
+      <p class="lead">Privacy, chain link, aluminum and farm fence, plus gates built to fit. Local since 2000, building fences since 2005.</p>
+      <ul class="facts">
+        <li><strong>20+ years</strong> local</li>
+        <li><strong>BBB A+</strong> accredited</li>
+        <li>Free quotes</li>
+        <li>American Fence Association member</li>
+      </ul>
+      <div class="ctas">
+        <a class="btn btn-main" href="#quote">Get a free quote</a>
+        <a class="btn btn-ghost" href="tel:8656702844"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(865) 670-2844</a>
+      </div>
+    </div>
+    <svg class="house" viewBox="0 0 420 320" role="img" aria-label="Drawing of a wood fence with an open gate in front of the Smoky Mountains">
+      <path d="M0 150 70 90l50 34 70-64 80 62 50-30 100 70v20H0z" fill="#2a4b38"/>
+      <path d="M0 175 90 125l60 30 80-50 90 56 100-40v60H0z" fill="#34593f"/>
+      <rect x="0" y="230" width="420" height="90" fill="#3e6b4a"/>
+      <g fill="#c58a52" stroke="#8c5a2e" stroke-width="2">
+        <path d="M20 270v-78l10-10 10 10v78z"/><path d="M48 270v-78l10-10 10 10v78z"/><path d="M76 270v-78l10-10 10 10v78z"/><path d="M104 270v-78l10-10 10 10v78z"/><path d="M132 270v-78l10-10 10 10v78z"/>
+        <path d="M268 270v-78l10-10 10 10v78z"/><path d="M296 270v-78l10-10 10 10v78z"/><path d="M324 270v-78l10-10 10 10v78z"/><path d="M352 270v-78l10-10 10 10v78z"/><path d="M380 270v-78l10-10 10 10v78z"/>
+      </g>
+      <g fill="#8c5a2e"><rect x="10" y="205" width="150" height="7"/><rect x="10" y="245" width="150" height="7"/><rect x="262" y="205" width="150" height="7"/><rect x="262" y="245" width="150" height="7"/></g>
+      <rect x="158" y="176" width="12" height="100" fill="#6b4220"/><rect x="252" y="176" width="12" height="100" fill="#6b4220"/>
+      <g class="gate"><path d="M170 200h44v62h-44z" fill="none" stroke="#d98c3f" stroke-width="5"/><path d="M170 200l44 62M192 200v62" stroke="#d98c3f" stroke-width="4"/></g>
+      <path d="M190 320c6-30 20-50 21-60" stroke="#c9b48f" stroke-width="20" fill="none" opacity=".5"/>
+    </svg>
+  </div>
+</header>
+
+<div class="tape" aria-hidden="true"></div>
+
+<section id="fences">
+  <div class="wrap">
+    <h2>Pick your fence</h2>
+    <p class="sub">Tap a fence type and tell us about how many feet you need. It goes right into your free quote request.</p>
+    <div class="picker">
+      <div class="types" id="types" role="group" aria-label="Fence type">
+        <button type="button" class="type" aria-pressed="true" data-k="wood"><b>Wood privacy</b><span>Backyards, pets and privacy</span></button>
+        <button type="button" class="type" aria-pressed="false" data-k="chain"><b>Chain link</b><span>Strong, simple, low cost</span></button>
+        <button type="button" class="type" aria-pressed="false" data-k="alum"><b>Aluminum</b><span>Pools and front yards</span></button>
+        <button type="button" class="type" aria-pressed="false" data-k="farm"><b>Farm fence</b><span>Pasture and property lines</span></button>
+        <button type="button" class="type" aria-pressed="false" data-k="gate"><b>Custom gates</b><span>Driveways and walk gates</span></button>
+        <button type="button" class="type" aria-pressed="false" data-k="land"><b>Landscaping</b><span>Finish the yard around it</span></button>
+      </div>
+      <div class="preview" aria-live="polite">
+        <svg id="pv" viewBox="0 0 300 120" aria-hidden="true"></svg>
+        <h3 id="pvh">Wood privacy</h3>
+        <p id="pvp">Tall board fence that blocks the view and keeps pets in.</p>
+        <div class="len"><label for="ft">About how many feet?</label><input id="ft" inputmode="numeric" placeholder="150" maxlength="5"></div>
+        <a class="btn btn-main" href="#quote" id="toQuote">Get a free quote</a>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:18px;font-size:.95rem">Sample list from your listings: we'll match it to exactly what you build.</p>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <h2>Recent fences</h2>
+    <p class="sub">Your job photos go here. Send us pictures from your phone and we'll add them.</p>
+    <div class="gal">
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: a privacy fence</div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: a pool fence</div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: a custom gate</div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: chain link</div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: farm fence</div></div>
+      <div class="ph"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-8 7"/></svg>Your photo: your crew or shop</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <div class="score"><b>A+</b><span>BBB accredited business</span></div>
+    <div class="revs revs2">
+      <div class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><p>“Fence looks great and we love it.”</p><small>Aluminum pool fence · Angi</small></div>
+      <div class="rev"><div class="stars" aria-label="5 stars">★★★★★</div><p>“Very pleased with the quality of work.”</p><small>The Barker Lounge · Expertise</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="quote">
+  <div class="wrap grid">
+    <div>
+      <h2>Get a free quote</h2>
+      <p class="sub">Call, text, send the form, or stop by the shop at 1939 Newport Hwy.</p>
+      <ul class="hours" id="hours">
+        <li data-d="1"><span>Monday</span><span>9 AM – 6 PM</span></li>
+        <li data-d="2"><span>Tuesday</span><span>9 AM – 6 PM</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9 AM – 6 PM</span></li>
+        <li data-d="4"><span>Thursday</span><span>9 AM – 6 PM</span></li>
+        <li data-d="5"><span>Friday</span><span>9 AM – 6 PM</span></li>
+        <li data-d="6"><span>Saturday</span><span>10 AM – 4 PM</span></li>
+        <li data-d="0" class="off"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <div class="contact-lines">
+        <a class="btn btn-main" href="tel:8656702844">Call (865) 670-2844</a>
+        <a class="btn btn-ghost" href="sms:8656702844">Text for a quote</a>
+      </div>
+    </div>
+    <form id="quoteForm" novalidate>
+      <h3>Tell us about your fence</h3>
+      <div class="row2">
+        <div><label for="n">Your name</label><input id="n" type="text" autocomplete="name"></div>
+        <div><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+      </div>
+      <div><label for="j">What do you need?</label><textarea id="j" rows="4" placeholder="About 200 feet of wood privacy fence around the backyard, with one walk gate..."></textarea></div>
+      <div><label for="a">Address or area</label><input id="a" type="text" autocomplete="street-address" placeholder="Sevierville, Pigeon Forge, Kodak..."></div>
+      <button class="btn btn-main" type="submit">Send my quote request</button>
+      <p class="note" id="fnote">In this sample the form doesn't send yet. On your live site it goes straight to your phone or email.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Stanley Fencing · 1939 Newport Hwy, Sevierville, TN · <a href="tel:8656702844">(865) 670-2844</a></span>
+    <span>Sample site by <a href="https://ridgecraftdigital.com">Ridgecraft Digital</a></span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-main" href="tel:8656702844">Call now</a>
+  <a class="btn btn-ghost" href="#quote">Free quote</a>
+</div>
+
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg';
+  var D={
+    wood:{h:'Wood privacy',p:'Tall board fence that blocks the view and keeps pets in.'},
+    chain:{h:'Chain link',p:'Strong and affordable for yards, dogs and businesses.'},
+    alum:{h:'Aluminum',p:'Clean, open look that works great around pools.'},
+    farm:{h:'Farm fence',p:'Woven wire, board or barbed wire for pasture and property lines.'},
+    gate:{h:'Custom gates',p:'Driveway and walk gates built to fit your opening.'},
+    land:{h:'Landscaping',p:'Beds, plants and cleanup to finish the yard around your new fence.'}
+  };
+  function draw(k){
+    var a='';
+    var ground='<rect x="0" y="104" width="300" height="16" fill="#3e6b4a"/>';
+    if(k==='wood'){for(var i=0;i<14;i++)a+='<path d="M'+(10+i*20)+' 104V30l9-8 9 8v74z" fill="#c58a52" stroke="#8c5a2e" stroke-width="1.5"/>';a+='<rect x="6" y="44" width="288" height="5" fill="#8c5a2e"/><rect x="6" y="84" width="288" height="5" fill="#8c5a2e"/>';}
+    else if(k==='chain'){a+='<defs><pattern id="cl" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0l10 10M10 0 0 10" stroke="#b9c4bd" stroke-width="1.4"/></pattern></defs><rect x="10" y="34" width="280" height="70" fill="url(#cl)"/><rect x="6" y="30" width="288" height="5" rx="2" fill="#dfe6e1"/>';for(var j=0;j<4;j++)a+='<rect x="'+(8+j*92)+'" y="28" width="6" height="76" rx="2" fill="#dfe6e1"/>';}
+    else if(k==='alum'){a+='<rect x="6" y="40" width="288" height="4" fill="#e8ece9"/><rect x="6" y="92" width="288" height="4" fill="#e8ece9"/>';for(var m=0;m<28;m++)a+='<path d="M'+(10+m*10.4)+' 104V34l2-6 2 6v70z" fill="#e8ece9"/>';}
+    else if(k==='farm'){for(var q=0;q<5;q++)a+='<rect x="'+(10+q*68)+'" y="36" width="8" height="68" fill="#8c5a2e"/>';[46,62,78,94].forEach(function(y){a+='<path d="M10 '+y+'h280" stroke="#b9c4bd" stroke-width="2"/>';});for(var r=0;r<28;r++)a+='<path d="M'+(14+r*10)+' 46v48" stroke="#b9c4bd" stroke-width="1"/>';}
+    else if(k==='gate'){a+='<rect x="40" y="28" width="10" height="76" fill="#6b4220"/><rect x="250" y="28" width="10" height="76" fill="#6b4220"/><path d="M50 40h200v58H50z" fill="none" stroke="#d98c3f" stroke-width="5"/><path d="M50 98 150 40 250 98M150 40v58M100 40v58M200 40v58" stroke="#d98c3f" stroke-width="3" fill="none"/>';}
+    else {for(var t=0;t<14;t++)a+='<path d="M'+(10+t*20)+' 104V64l9-8 9 8v40z" fill="#c58a52" stroke="#8c5a2e" stroke-width="1.5"/>';a+='<ellipse cx="60" cy="104" rx="46" ry="12" fill="#5b8f62"/><ellipse cx="160" cy="106" rx="40" ry="10" fill="#6aa36f"/><ellipse cx="250" cy="104" rx="44" ry="12" fill="#5b8f62"/><circle cx="40" cy="92" r="5" fill="#e9b949"/><circle cx="150" cy="96" r="5" fill="#e98c6a"/><circle cx="262" cy="92" r="5" fill="#e9b949"/>';}
+    document.getElementById('pv').innerHTML=a+ground;
+    document.getElementById('pvh').textContent=D[k].h;document.getElementById('pvp').textContent=D[k].p;
+  }
+  var cur='wood', bs=[].slice.call(document.querySelectorAll('#types .type'));
+  bs.forEach(function(b){b.addEventListener('click',function(){cur=b.getAttribute('data-k');bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});draw(cur);})});
+  draw(cur);
+  document.getElementById('toQuote').addEventListener('click',function(){
+    var ft=document.getElementById('ft').value.replace(/\D/g,''), j=document.getElementById('j');
+    j.value=D[cur].h+(ft&&cur!=='gate'&&cur!=='land'?', about '+ft+' feet':'')+'. ';
+  });
+  var d=new Date().getDay(), li=document.querySelector('#hours li[data-d="'+d+'"]');
+  if(li){li.classList.add('today'); li.firstElementChild.textContent+=' (today)';}
+  document.getElementById('quoteForm').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,note=document.getElementById('fnote');
+    if(!f.n.value.trim()||!f.p.value.trim()){note.className='note';note.textContent='Add your name and phone so we can reach you.';return;}
+    note.className='thanks';note.textContent='This is where your customer would see "Thanks, we\u2019ll call you soon." In the sample nothing was sent.';
+  });
+})();
+</script>
+</body>
+</html>
